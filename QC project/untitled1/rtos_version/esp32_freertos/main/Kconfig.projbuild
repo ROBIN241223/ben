@@ -1,0 +1,33 @@
+menu "Untitled1 RTOS Configuration"
+
+    config MAIN_TASK_STACK_SIZE
+        int "Main task stack size"
+        default 8192
+        help
+            Stack size for the main application task
+
+    config MAIN_TASK_PRIORITY
+        int "Main task priority"
+        default 5
+        help
+            Priority for the main application task
+
+    config UI_UPDATE_PERIOD_MS
+        int "UI update period in milliseconds"
+        default 100
+        help
+            Period for updating the UI/display
+
+    config ENABLE_WIFI
+        bool "Enable WiFi functionality"
+        default y
+        help
+            Enable WiFi connectivity for the application
+
+    config ENABLE_BLUETOOTH
+        bool "Enable Bluetooth functionality"
+        default n
+        help
+            Enable Bluetooth connectivity for the application
+
+endmenu

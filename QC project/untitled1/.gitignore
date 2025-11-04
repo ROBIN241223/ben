@@ -1,0 +1,115 @@
+# Qt Creator and CMake generated files
+# ----------------------------------------------------------------------------
+
+# Qt Creator
+*.user
+*.autosave
+*_qmlcache.qrc
+
+# C++ objects and libs
+*.so
+*.so.*
+*.a
+*.la
+*.lai
+*.dll
+*.dylib
+*.o
+*.obj
+*.core
+*.moc
+*.orig
+*.rej
+*_pch.h.cpp
+*_resource.rc
+*.qm
+.#*
+*.*#
+core
+!core/
+tags
+.DS_Store
+.directory
+*.debug
+Makefile*
+*.prl
+*.app
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+Thumbs.db
+*.res
+*.rc
+/.qmake.cache
+/.qmake.stash
+
+# Build directories
+build*/
+debug/
+release/
+Debug/
+Release/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.cmake
+!CMakeLists.txt
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Temporary files
+*~
+*.tmp
+*.bak
+*.swp
+*.swo
+.*.swp
+
+# Visual Studio generated files
+*.ib_pdb_index
+*.idb
+*.ilk
+*.exe
+*.pdb
+
+# RTOS Build files
+*.bin
+*.hex
+*.elf
+*.map
+
+# IDE files
+*.cbp
+*.depend
+*.layout
+
+# OS generated files
+ehthumbs.db
+*.ilk
+*.pdb
+*.sln
+*.suo
+*.vcproj
+*vcproj.*.*.user
+*.ncb
+*.sdf
+*.opensdf
+*.vcxproj
+*vcxproj.*
+
+# MinGW generated files
+*.Debug
+*.Release
+
+# Python byte code
+*.pyc
+
+# Binaries
+# --------
+*.dll
+*.exe
+
